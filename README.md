@@ -63,24 +63,31 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
 **INTEGRATOR:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1478" alt="image" src="https://github.com/user-attachments/assets/eb110494-6134-4b95-a867-37a8cacdc213" />
 
 
   **MODEL GRAPH:**
+<img width="1126" height="1576" alt="image" src="https://github.com/user-attachments/assets/49b14f69-2d62-4461-a585-94ee18c8e4e6" />
 
 
   **TABULATION:**
- 
+  <img width="1600" height="1144" alt="image" src="https://github.com/user-attachments/assets/74a9a57c-c6f8-4c4c-aeae-797c354bb0f7" />
+
 
 **MODEL CALCULATION:**
+<img width="1222" height="1600" alt="image" src="https://github.com/user-attachments/assets/9346bf43-8019-4d51-a74a-91e10b43d96d" />
 
 **DIFFERENTIATOR:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="907" alt="image" src="https://github.com/user-attachments/assets/8a912a45-0afc-4a60-9b66-dab86b5e0c32" />
 
 
   **MODEL GRAPH:**
+<img width="1080" height="1407" alt="image" src="https://github.com/user-attachments/assets/8c5f8f5c-f6e5-423a-988e-f8261efe1712" />
 
 
   **TABULATION:**
+<img width="968" height="1600" alt="image" src="https://github.com/user-attachments/assets/34a482a2-59fa-428f-90b3-90b24051c6b1" />
 
  
 
