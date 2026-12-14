@@ -1,4 +1,6 @@
-simulatioin-of-Integrator-and-Differentiator
+Simulatioin-of-Integrator-and-Differentiator
+
+
 **AIM:**
 To design , implement and simulate  an integrator and differentiator circuits
 
